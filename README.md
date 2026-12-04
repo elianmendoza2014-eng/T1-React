@@ -54,5 +54,7 @@ npm run preview
 🌐 Despliegue en Vercel
 El repositorio incorpora el archivo vercel.json configurado con reglas rewrites apuntando a /index.html, evitando errores 404 al recargar o navegar directamente por las rutas de react-router-dom en producción.
 
+Enlace para ejecutar Vercel: https://t1-react.vercel.app/
+
 👨‍💻 Autor
 Elián Mendoza Arango
