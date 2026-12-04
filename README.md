@@ -1,17 +1,18 @@
-# 🎮 Game Center | T1-React con Bootstrap 5
+Markdown
+# 🕹️ Game Center | T1-React con Bootstrap 5
 
-Aplicación web desarrollada con **React 19**, **Vite 8**, **Bootstrap 5** y **Bootstrap Icons**, replicando la arquitectura modular por funcionalidades (*Feature-Based Architecture*) de `T1_React-main` y preparada para despliegue directo en **Vercel**.
+Interfaz web construida con **React 19**, **Vite 8**, **Bootstrap 5** y **Bootstrap Icons**, estructurada bajo una arquitectura modular organizada por funcionalidades (*Feature-Based Architecture*) tomando como referencia `T1_React-main` y configurada para desplegarse sin fricciones en **Vercel**.
 
-## 🛠️ Tecnologías utilizadas
+## ⚙️ Stack tecnológico
 
-- **React 19** — Biblioteca principal para construir interfaces mediante componentes funcionales.
-- **Vite 8** — Entorno de desarrollo rápido y empaquetado optimizado.
-- **Bootstrap 5 + Bootstrap Icons** — Sistema de grillas responsivo, componentes, utilidades CSS/JS e íconos.
-- **React Router DOM** — Navegación SPA con carga diferida (`lazy` / `Suspense`).
-- **Vite PWA** — Soporte para Progressive Web App.
-- **Oxlint** — Análisis estático del código.
+- **React 19** — Desarrollo de la interfaz de usuario basada en componentes funcionales y reutilizables.
+- **Vite 8** — Servidor de desarrollo ultrarrápido y empaquetador optimizado para producción.
+- **Bootstrap 5 + Bootstrap Icons** — Sistema de rejilla responsivo, componentes interactivos, utilidades de estilo e iconografía.
+- **React Router DOM** — Enrutamiento tipo SPA con importación dinámica (`lazy` / `Suspense`).
+- **Vite PWA** — Integración para soporte de Aplicación Web Progresiva.
+- **Oxlint** — Linter para verificación estática y calidad del código.
 
-## 📁 Estructura del proyecto
+## 📂 Organización de carpetas
 
 ```text
 T1-React/
@@ -43,18 +44,15 @@ T1-React/
 ├── vercel.json
 ├── vite.config.js
 └── README.md
-```
-
-## 🚀 Scripts disponibles
-
-```bash
+💻 Comandos de ejecución
+Bash
 npm install
 npm run dev
 npm run build
 npm run lint
 npm run preview
-```
+🌐 Despliegue en Vercel
+El repositorio incorpora el archivo vercel.json configurado con reglas rewrites apuntando a /index.html, evitando errores 404 al recargar o navegar directamente por las rutas de react-router-dom en producción.
 
-## ▲ Despliegue en Vercel
-
-El proyecto incluye `vercel.json` con `rewrites` hacia `/index.html` para que las rutas de `react-router-dom` funcionen correctamente al recargar cualquier vista en producción.
+👨‍💻 Autor
+Elián Mendoza Arango
